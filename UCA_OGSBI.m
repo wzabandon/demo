@@ -1,4 +1,6 @@
 %% 基于均匀圆阵的稀疏贝叶斯学习DOA估计
+% 参考文献: Off-Grid Direction of Arrival Estimation 
+% Using Sparse Bayesian Inference
 clc; clear; close all;
 
 %% ==================== 1. 系统参数 ====================
